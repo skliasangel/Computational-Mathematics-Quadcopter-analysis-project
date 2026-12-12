@@ -1,1 +1,1 @@
-# Use branches "1st Problem" & "2nd problem" for this project
+# Use branches "1st-Problem" & "2nd-problem" for this project
