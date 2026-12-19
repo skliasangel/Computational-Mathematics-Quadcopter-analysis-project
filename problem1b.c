@@ -2,7 +2,7 @@
 
 #include <stdio.h>
 #include <math.h>
-#define AM 9
+#define AM 5748
 #define G 9.81
 #define M 1
 #define I_z 0.08
