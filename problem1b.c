@@ -62,6 +62,7 @@ int main() {
     printf("Computation complete. Saved %d steps to problem1b_results.csv\n", steps);
 
     //Pipe creation
+    /*
     FILE *gp = popen("gnuplot", "w");
     if(gp == NULL){
         perror("Error opening gnuplot.");
@@ -112,6 +113,7 @@ int main() {
 
     pclose(gp);
     printf("Saved plot images. \n");
+    */
 
     return 0;
 }
