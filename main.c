@@ -43,8 +43,10 @@ int main(void){
         }
         fclose(fd);
     }
-
-
+    /*
+    Graphs are generated using the following script, utilizing the CSV files produced by the preceding code.
+    */
+    /*
     FILE *gp = popen("gnuplot -persistent", "w");
 
     if (gp == NULL) {
@@ -101,6 +103,7 @@ int main(void){
 
     fflush(gp);
     pclose(gp);
+    */
 
     return 0;
 }
